@@ -1,0 +1,60 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-12 18:59:09,227 [    INFO] Validating 31 files
+2026-12-12 18:59:23,541 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:59:24,487 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:59:24,692 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:59:24,692 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:59:24,779 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:59:24,976 [    INFO] [1/31] sub-GG/sub-GG_ses-GG-063_behavior+ecephys.nwb: OK
+2026-12-12 18:59:25,305 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:59:25,323 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:59:25,602 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:59:25,985 [    INFO] [2/31] sub-FF/sub-FF_ses-FF-130_behavior+ecephys.nwb: OK
+2026-12-12 18:59:26,421 [    INFO] [3/31] sub-GG/sub-GG_ses-GG-097_behavior+ecephys.nwb: OK
+2026-12-12 18:59:26,524 [    INFO] [4/31] sub-GG/sub-GG_ses-GG-069_behavior+ecephys.nwb: OK
+2026-12-12 18:59:26,551 [    INFO] [5/31] sub-GG/sub-GG_ses-GG-149_behavior+ecephys.nwb: OK
+2026-12-12 18:59:27,134 [    INFO] [6/31] sub-FF/sub-FF_ses-FF-167_behavior+ecephys.nwb: OK
+2026-12-12 18:59:27,166 [    INFO] [7/31] sub-FF/sub-FF_ses-FF-103_behavior+ecephys.nwb: OK
+2026-12-12 18:59:28,389 [    INFO] [8/31] sub-EE/sub-EE_ses-EE-080_ecephys.nwb: OK
+2026-12-12 18:59:29,819 [    INFO] [9/31] sub-EE/sub-EE_ses-EE-048_ecephys.nwb: OK
+2026-12-12 18:59:30,280 [    INFO] [10/31] sub-EE/sub-EE_ses-EE-084_ecephys.nwb: OK
+2026-12-12 18:59:30,514 [    INFO] [11/31] sub-EE/sub-EE_ses-EE-086_ecephys.nwb: OK
+2026-12-12 18:59:30,846 [    INFO] [12/31] sub-EE/sub-EE_ses-EE-046_ecephys.nwb: OK
+2026-12-12 18:59:31,424 [    INFO] [13/31] sub-EE/sub-EE_ses-EE-081_ecephys.nwb: OK
+2026-12-12 18:59:31,993 [    INFO] [14/31] sub-EE/sub-EE_ses-EE-088_behavior+ecephys.nwb: OK
+2026-12-12 18:59:32,380 [    INFO] [15/31] sub-EE/sub-EE_ses-EE-152_behavior+ecephys.nwb: OK
+2026-12-12 18:59:44,186 [    INFO] [16/31] sub-EE/sub-EE_ses-EE-188_behavior+ecephys.nwb: OK
+2026-12-12 18:59:46,734 [    INFO] [17/31] sub-EE/sub-EE_ses-EE-043_ecephys.nwb: OK
+2026-12-12 18:59:46,756 [    INFO] [18/31] sub-EE/sub-EE_ses-EE-044_ecephys.nwb: OK
+2026-12-12 18:59:47,748 [    INFO] [19/31] sub-EE/sub-EE_ses-EE-085_ecephys.nwb: OK
+2026-12-12 18:59:48,241 [    INFO] [20/31] sub-EE/sub-EE_ses-EE-047_ecephys.nwb: OK
+2026-12-12 18:59:48,423 [    INFO] [21/31] sub-EE/sub-EE_ses-EE-210_ecephys.nwb: OK
+2026-12-12 18:59:48,919 [    INFO] [22/31] sub-EE/sub-EE_ses-EE-050_ecephys.nwb: OK
+2026-12-12 18:59:50,444 [    INFO] [23/31] sub-EE/sub-EE_ses-EE-083_ecephys.nwb: OK
+2026-12-12 18:59:50,587 [    INFO] [24/31] sub-EE/sub-EE_ses-EE-049_behavior+ecephys.nwb: OK
+2026-12-12 18:59:50,814 [    INFO] [25/31] sub-EE/sub-EE_ses-EE-082_ecephys.nwb: OK
+2026-12-12 18:59:51,552 [    INFO] [26/31] sub-EE/sub-EE_ses-EE-042_ecephys.nwb: OK
+2026-12-12 18:59:51,639 [    INFO] [27/31] sub-EE/sub-EE_ses-EE-087_ecephys.nwb: OK
+2026-12-12 18:59:52,145 [    INFO] [28/31] sub-EE/sub-EE_ses-EE-089_ecephys.nwb: OK
+2026-12-12 19:00:02,058 [    INFO] [29/31] sub-EE/sub-EE_ses-EE-196_behavior+ecephys.nwb: OK
+2026-12-12 19:00:09,291 [    INFO] [30/31] sub-EE/sub-EE_ses-EE-165_behavior+ecephys.nwb: OK
+2026-12-12 19:00:17,349 [    INFO] [31/31] sub-EE/sub-EE_ses-EE-045_ecephys.nwb: OK
+2026-12-12 19:00:18,786 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 31
+By severity:
+  INFO: 31
+By validator:
+  dandi: 31
+By standard:
+  DANDI-LAYOUT: 31
+2026-12-12 19:00:18,786 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-18.59.06Z-4158.log
+2026-12-12 19:00:19,739 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.00.19Z-12684.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
